@@ -99,6 +99,7 @@ export function CTASection() {
               className="bg-white text-purple-900 hover:bg-white/90 px-10 py-7 text-lg group"
             >
               資料をダウンロード
+              <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Button>
           </motion.div>
 
