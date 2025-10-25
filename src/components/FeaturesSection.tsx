@@ -37,7 +37,7 @@ const features = [
 
 export function FeaturesSection() {
   return (
-    <section id="features" className="py-24 bg-gradient-to-b from-white to-purple-50/30">
+    <section className="py-24 bg-gradient-to-b from-white to-purple-50/30">
       <div className="container mx-auto px-4">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

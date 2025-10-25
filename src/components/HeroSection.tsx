@@ -93,7 +93,8 @@ export function HeroSection() {
             </Button>
             <Button
               size="lg"
-              className="bg-white text-purple-900 hover:bg-white/90 px-8 py-6 text-lg"
+              variant="outline"
+              className="border-white/50 text-white hover:bg-white/10 px-8 py-6 text-lg"
             >
               カリキュラムを見る
             </Button>
@@ -106,16 +107,16 @@ export function HeroSection() {
             className="mt-16 grid grid-cols-3 gap-8 max-w-2xl mx-auto"
           >
             <div className="text-white">
-              <div className="text-white/70">短期完結型</div>
-              <div className="text-4xl mb-2 text-[36px]">6ヶ月</div>
+              <div className="text-4xl mb-2 text-[36px]">6</div>
+              <div className="text-white/70">ヶ月完結</div>
             </div>
             <div className="text-white">
-              <div className="text-white/70">卒業生</div>
               <div className="text-4xl mb-2">100+</div>
+              <div className="text-white/70">卒業生</div>
             </div>
             <div className="text-white">
-              <div className="text-white/70">満足度</div>
               <div className="text-4xl mb-2">98%</div>
+              <div className="text-white/70">満足度</div>
             </div>
           </motion.div>
         </motion.div>
