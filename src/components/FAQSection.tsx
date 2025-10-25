@@ -51,7 +51,7 @@ const faqs = [
 
 export function FAQSection() {
   return (
-    <section id="faq" className="py-24 bg-gradient-to-b from-purple-50/30 to-white">
+    <section className="py-24 bg-gradient-to-b from-purple-50/30 to-white">
       <div className="container mx-auto px-4">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

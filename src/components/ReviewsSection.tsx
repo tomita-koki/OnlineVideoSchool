@@ -22,7 +22,7 @@ const reviews = [
     role: "YouTubeクリエイター",
     image: "https://images.unsplash.com/photo-1758518727888-ffa196002e59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMHdvbWFuJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MXx8fHwxNzYwODI0ODUwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
     content: "自分のYouTubeチャンネルの編集スキルを向上させたくて受講しました。AfterEffectsでのモーショングラフィックスなど、プロレベルの技術が身につき、チャンネル登録者数も2倍に！",
-    rating: 4,
+    rating: 5,
   },
   {
     name: "山本 大輔",
@@ -35,7 +35,7 @@ const reviews = [
 
 export function ReviewsSection() {
   return (
-    <section id="reviews" className="py-24 bg-gradient-to-b from-purple-50/30 to-white">
+    <section className="py-24 bg-gradient-to-b from-purple-50/30 to-white">
       <div className="container mx-auto px-4">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -69,8 +69,7 @@ export function ReviewsSection() {
                   <img
                     src={review.image}
                     alt={review.name}
-                    className="w-16 h-16 rounded-full object-cover object-center ring-2 ring-purple-200"
-                    style={{ objectPosition: 'center 30%' }}
+                    className="w-16 h-16 rounded-full object-cover ring-2 ring-purple-200"
                   />
                   <div className="flex-1">
                     <h4 className="text-gray-900 mb-1">{review.name}</h4>

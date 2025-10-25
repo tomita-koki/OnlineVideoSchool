@@ -41,27 +41,27 @@ export function Footer() {
             <h4 className="text-white mb-4">クイックリンク</h4>
             <ul className="space-y-3 text-sm">
               <li>
-                <a href="#features" className="hover:text-purple-400 transition-colors">
+                <a href="#" className="hover:text-purple-400 transition-colors">
                   カリキュラム
                 </a>
               </li>
               <li>
-                <a href="#pricing" className="hover:text-purple-400 transition-colors">
+                <a href="#" className="hover:text-purple-400 transition-colors">
                   料金プラン
                 </a>
               </li>
               <li>
-                <a href="#reviews" className="hover:text-purple-400 transition-colors">
+                <a href="#" className="hover:text-purple-400 transition-colors">
                   受講生の声
                 </a>
               </li>
               <li>
-                <a href="#faq" className="hover:text-purple-400 transition-colors">
+                <a href="#" className="hover:text-purple-400 transition-colors">
                   よくある質問
                 </a>
               </li>
               <li>
-                <a href="#contact" className="hover:text-purple-400 transition-colors">
+                <a href="#" className="hover:text-purple-400 transition-colors">
                   無料相談
                 </a>
               </li>
